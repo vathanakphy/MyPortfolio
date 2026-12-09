@@ -1,0 +1,418 @@
+{
+  "title": "Learning Archive",
+  "subtitle": "Four years of Computer Science learning, work, internships, and memories.",
+  "description": "",
+  "studyPeriod": "",
+  "learningAreas": [],
+  "years": [
+    {
+      "id": "year-1",
+      "yearNumber": 1,
+      "title": "Year 1",
+      "subtitle": "Foundations",
+      "period": "2023–2024",
+      "terms": [
+        {
+          "id": "year-1-term-1",
+          "termNumber": 1,
+          "name": "Term 1",
+          "duration": "Feb 12, 2024 - May 3, 2024",
+          "courses": [
+            {
+              "id": "y1-t1-linear-algebra",
+              "name": "Linear Algebra",
+              "resources": []
+            },
+            {
+              "id": "y1-t1-it-essentials",
+              "name": "IT Essentials",
+              "resources": []
+            },
+            {
+              "id": "y1-t1-visual-art",
+              "name": "Visual Art",
+              "resources": []
+            },
+            {
+              "id": "y1-t1-interpersonal-skills-and-critical-thinking",
+              "name": "Interpersonal Skills and Critical Thinking",
+              "resources": []
+            },
+            {
+              "id": "y1-t1-computer-programming-fundamentals",
+              "name": "Computer Programming Fundamentals",
+              "resources": []
+            }
+          ]
+        },
+        {
+          "id": "year-1-term-2",
+          "termNumber": 2,
+          "name": "Term 2",
+          "duration": "May 20, 2024 - Jul 31, 2024",
+          "courses": [
+            {
+              "id": "y1-t2-introduction-to-networks-ccna1",
+              "name": "Introduction to Networks (CCNA1)",
+              "resources": [
+                {
+                  "id": "ccna1-presentation-slides",
+                  "title": "CCNA1 Presentation",
+                  "type": "slides",
+                  "url": "https://drive.google.com/file/d/1mdrb0FvDUYa8p0QYD3ZmIyYKj65GubXd/preview",
+                  "previewUrl": "https://drive.google.com/thumbnail?id=1mdrb0FvDUYa8p0QYD3ZmIyYKj65GubXd&sz=w1000",
+                  "displayMode": "pdf"
+                },
+                {
+                  "id": "ccna1-video-presentation",
+                  "title": "CCNA1 Presentation",
+                  "type": "video",
+                  "description": "Video presentation for Introduction to Networks (CCNA1).",
+                  "url": "https://youtu.be/4f-7Rbrz8IA",
+                  "displayMode": "youtube"
+                },
+                {
+                  "id": "ccna1-project-report",
+                  "title": "CCNA1 Project",
+                  "type": "report",
+                  "url": "https://drive.google.com/file/d/1igzxp3Mw7Jot_k2Ih6AmrxfFKkxeRGbf/preview",
+                  "previewUrl": "https://drive.google.com/thumbnail?id=1igzxp3Mw7Jot_k2Ih6AmrxfFKkxeRGbf&sz=w1000",
+                  "displayMode": "pdf"
+                }
+              ]
+            },
+            {
+              "id": "y1-t2-discrete-mathematics",
+              "name": "Discrete Mathematics",
+              "resources": []
+            },
+            {
+              "id": "y1-t2-probability-and-statistics",
+              "name": "Probability and Statistics",
+              "resources": []
+            },
+            {
+              "id": "y1-t2-advanced-programming",
+              "name": "Advanced Programming",
+              "resources": [
+                {
+                  "id": "advanced-programming-department-store-slides",
+                  "title": "Department Store",
+                  "type": "slides",
+                  "url": "https://drive.google.com/file/d/1ydodM21nVlR9X8WcLuAhVcsXddaZrH-z/preview",
+                  "previewUrl": "https://drive.google.com/thumbnail?id=1ydodM21nVlR9X8WcLuAhVcsXddaZrH-z&sz=w1000",
+                  "displayMode": "pdf"
+                },
+                {
+                  "id": "advanced-programming-department-store-report",
+                  "title": "Department Store",
+                  "type": "report",
+                  "url": "https://drive.google.com/file/d/1dWrw0fRJP7-NxguExgWZOe7Vrfea36SG/preview",
+                  "previewUrl": "https://drive.google.com/thumbnail?id=1dWrw0fRJP7-NxguExgWZOe7Vrfea36SG&sz=w1000",
+                  "displayMode": "pdf"
+                },
+                {
+                  "id": "advanced-programming-department-store-github",
+                  "title": "Department Store",
+                  "type": "code",
+                  "url": "https://github.com/CPF-CADT/department-store-project",
+                  "displayMode": "code"
+                }
+              ]
+            },
+            {
+              "id": "y1-t2-information-literacy",
+              "name": "Information Literacy",
+              "resources": [
+                {
+                  "id": "information-literacy-phishing-research",
+                  "title": "Phishing Attack",
+                  "type": "report",
+                  "url": "https://drive.google.com/file/d/1PFq3XLyW_TZHZu60kWCk3YBJu6mN5t9h/preview",
+                  "previewUrl": "https://drive.google.com/thumbnail?id=1PFq3XLyW_TZHZu60kWCk3YBJu6mN5t9h&sz=w1000",
+                  "displayMode": "pdf"
+                },
+                {
+                  "id": "information-literacy-vr-research-slides",
+                  "title": "VR Research",
+                  "type": "slides",
+                  "url": "https://drive.google.com/file/d/1XpjN-KQ5tupIFvCrB_lMDnFsnopGH3f5/preview",
+                  "previewUrl": "https://drive.google.com/thumbnail?id=1XpjN-KQ5tupIFvCrB_lMDnFsnopGH3f5&sz=w1000",
+                  "displayMode": "pdf"
+                },
+                {
+                  "id": "information-literacy-social-engineering-research",
+                  "title": "Social Engineering",
+                  "type": "slides",
+                  "url": "https://drive.google.com/file/d/1QeSU9ta-5u69HogSVReNn2eeBq_sqDBI/preview",
+                  "previewUrl": "https://drive.google.com/thumbnail?id=1QeSU9ta-5u69HogSVReNn2eeBq_sqDBI&sz=w1000",
+                  "displayMode": "pdf"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "year-2",
+      "yearNumber": 2,
+      "title": "Year 2",
+      "subtitle": "Core Computer Science",
+      "period": "2024–2025",
+      "terms": [
+        {
+          "id": "year-2-term-1",
+          "termNumber": 1,
+          "name": "Term 1",
+          "duration": "Sep 30, 2024 - Dec 27, 2024",
+          "courses": [
+            {
+              "id": "y2-t1-advanced-algorithms",
+              "name": "Advanced Algorithms",
+              "resources": []
+            },
+            {
+              "id": "y2-t1-basic-robotics",
+              "name": "Basic Robotics",
+              "resources": []
+            },
+            {
+              "id": "y2-t1-object-oriented-programming",
+              "name": "Object-Oriented Programming",
+              "resources": []
+            },
+            {
+              "id": "y2-t1-web-design",
+              "name": "Web Design",
+              "resources": []
+            },
+            {
+              "id": "y2-t1-introduction-to-effective-business-communication",
+              "name": "Introduction to Effective Business Communication",
+              "resources": []
+            }
+          ]
+        },
+        {
+          "id": "year-2-term-2",
+          "termNumber": 2,
+          "name": "Term 2",
+          "duration": "Jan 13, 2025 - Apr 4, 2025",
+          "courses": [
+            {
+              "id": "y2-t2-database-analysis-and-design",
+              "name": "Database Analysis and Design",
+              "resources": []
+            },
+            {
+              "id": "y2-t2-computer-architecture",
+              "name": "Computer Architecture",
+              "resources": []
+            },
+            {
+              "id": "y2-t2-operating-system",
+              "name": "Operating System",
+              "resources": []
+            },
+            {
+              "id": "y2-t2-frontend-development",
+              "name": "Frontend Development",
+              "resources": []
+            },
+            {
+              "id": "y2-t2-entrepreneurship",
+              "name": "Entrepreneurship",
+              "resources": []
+            }
+          ]
+        },
+        {
+          "id": "year-2-term-3",
+          "termNumber": 3,
+          "name": "Term 3",
+          "duration": "Apr 21, 2025 - Jul 11, 2025",
+          "courses": [
+            {
+              "id": "y2-t3-database-administration",
+              "name": "Database Administration",
+              "resources": []
+            },
+            {
+              "id": "y2-t3-software-engineering",
+              "name": "Software Engineering",
+              "resources": []
+            },
+            {
+              "id": "y2-t3-automata",
+              "name": "Automata",
+              "resources": []
+            },
+            {
+              "id": "y2-t3-backend-development",
+              "name": "Backend Development",
+              "resources": []
+            },
+            {
+              "id": "y2-t3-research-methodology",
+              "name": "Research Methodology",
+              "resources": []
+            },
+            {
+              "id": "y2-t3-human-computer-interaction",
+              "name": "Human-Computer Interaction",
+              "resources": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "year-3",
+      "yearNumber": 3,
+      "title": "Year 3",
+      "subtitle": "Advanced Development",
+      "period": "2025–2026",
+      "terms": [
+        {
+          "id": "year-3-term-1",
+          "termNumber": 1,
+          "name": "Term 1",
+          "duration": "Sep 30, 2025 - Dec 26, 2025",
+          "courses": [
+            {
+              "id": "y3-t1-project-management",
+              "name": "Project Management",
+              "resources": []
+            },
+            {
+              "id": "y3-t1-capstone-project-i",
+              "name": "Capstone Project I",
+              "resources": []
+            },
+            {
+              "id": "y3-t1-fundamental-of-mobile-development",
+              "name": "Fundamental of Mobile Development",
+              "resources": []
+            },
+            {
+              "id": "y3-t1-fundamental-of-game-development",
+              "name": "Fundamental of Game Development",
+              "resources": []
+            },
+            {
+              "id": "y3-t1-introduction-to-cybersecurity",
+              "name": "Introduction to Cybersecurity",
+              "resources": []
+            }
+          ]
+        },
+        {
+          "id": "year-3-term-2",
+          "termNumber": 2,
+          "name": "Term 2",
+          "duration": "Jan 12, 2026 - Apr 10, 2026",
+          "courses": [
+            {
+              "id": "y3-t2-project-management",
+              "name": "Project Management",
+              "resources": []
+            },
+            {
+              "id": "y3-t2-capstone-project-i",
+              "name": "Capstone Project I",
+              "resources": []
+            },
+            {
+              "id": "y3-t2-fundamental-of-mobile-development",
+              "name": "Fundamental of Mobile Development",
+              "resources": []
+            },
+            {
+              "id": "y3-t2-fundamental-of-game-development",
+              "name": "Fundamental of Game Development",
+              "resources": []
+            },
+            {
+              "id": "y3-t2-introduction-to-cybersecurity",
+              "name": "Introduction to Cybersecurity",
+              "resources": []
+            }
+          ]
+        },
+        {
+          "id": "year-3-term-3",
+          "termNumber": 3,
+          "name": "Term 3",
+          "duration": "Apr 20, 2026 - Jul 17, 2026",
+          "courses": [
+            {
+              "id": "y3-t3-internship",
+              "name": "Internship",
+              "isInternship": true,
+              "resources": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "year-4",
+      "yearNumber": 4,
+      "title": "Year 4",
+      "subtitle": "Specialization and Professional Experience",
+      "period": "2026–2027",
+      "terms": [
+        {
+          "id": "year-4-term-1",
+          "termNumber": 1,
+          "name": "Term 1",
+          "duration": "Sep 29, 2026 - Dec 31, 2026",
+          "courses": [
+            {
+              "id": "y4-t1-quantum-computing",
+              "name": "Quantum Computing",
+              "resources": []
+            },
+            {
+              "id": "y4-t1-devops",
+              "name": "DevOps",
+              "resources": []
+            },
+            {
+              "id": "y4-t1-leadership",
+              "name": "Leadership",
+              "resources": []
+            },
+            {
+              "id": "y4-t1-fundamental-of-machine-learning",
+              "name": "Fundamental of Machine Learning",
+              "resources": []
+            },
+            {
+              "id": "y4-t1-information-web-retrieval-analytics",
+              "name": "Information Web Retrieval Analytics",
+              "resources": []
+            }
+          ]
+        },
+        {
+          "id": "year-4-term-2",
+          "termNumber": 2,
+          "name": "Term 2",
+          "duration": "Jan 4, 2027 - Apr 30, 2027",
+          "courses": [
+            {
+              "id": "y4-t2-four-month-internship",
+              "name": "Four-month Internship",
+              "isInternship": true,
+              "resources": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "internships": [],
+  "memories": []
+}
