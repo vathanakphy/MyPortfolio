@@ -1,3 +1,3 @@
-import nak from '../assets/nak.png';
+import nak from '../assets/nak.jpeg';
 
 export const userImage = nak;
