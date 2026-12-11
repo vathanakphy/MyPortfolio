@@ -32,7 +32,11 @@ export default function LearningPage() {
         <span className="hidden sm:inline">Back to Home</span>
         <Home size={18} className="sm:hidden" />
       </Link>
-      <LearningArchiveSection archive={learningArchiveData} />
+      {/* <LearningArchiveSection archive={learningArchiveData} />
+       */}
+      <div>
+        In Construction
+      </div>
     </section>
   );
 }
