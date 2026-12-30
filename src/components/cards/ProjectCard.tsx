@@ -403,14 +403,16 @@ const ProjectCard: React.FC<{ project: Project }> = ({ project }) => {
                             </>
                         )}
 
-                        {project.frontendUrl && (
-                            <button
-                                onClick={() => openModal('frontend')}
-                                className="inline-flex items-center gap-1 px-3 py-1.5 text-sm font-medium text-green-600 bg-green-50 rounded-md hover:bg-green-100 cursor-pointer"
+                        {project.demo && !youtubeVideoId && (
+                            <a
+                                href={project.demo}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex items-center gap-1 px-3 py-1.5 text-sm font-medium text-green-700 bg-green-50 rounded-md hover:bg-green-100 cursor-pointer"
                             >
                                 <Monitor size={12} />
-                                Try Live
-                            </button>
+                                Live Demo
+                            </a>
                         )}
 
                         {project.frontendUrl && (
