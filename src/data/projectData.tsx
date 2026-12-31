@@ -431,6 +431,11 @@ export const allProjects: Project[] = [  {
     academicYear: "Year 2",
     demo: "https://youtu.be/ZU_P9FArZj4",
     youtubeVideoId: "ZU_P9FArZj4",
+    frontendUrl: "https://computer-shop-rho-wine.vercel.app/",
+    adminAccess: {
+      email: "admin@techgear.com",
+      password: "Admin@123",
+    },
     codeUrl: "https://github.com/CPF-CADT/computer-shop",
   },
   {
