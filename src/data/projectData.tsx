@@ -571,6 +571,9 @@ export const allProjects: Project[] = [  {
       Backend: ["Bash"],
       OS: ["Linux", "Unix-based"],
     },
+    screenshots: [
+      "https://res.cloudinary.com/dokut37k6/image/upload/v1798711420/c1b0bdb9-7505-424a-b299-e5f0cd240253.png",
+    ],
     projectType: "System Tools",
     startDate: "Feb 2025",
     endDate: "Mar 2025",
@@ -594,6 +597,9 @@ export const allProjects: Project[] = [  {
       Backend: ["Java", "MySQL"],
       Concepts: ["OOP", "JDBC"],
     },
+    screenshots: [
+      "https://res.cloudinary.com/dokut37k6/image/upload/v1798711283/73769497-3892-4b4f-9b5e-14433c836907.png",
+    ],
     projectType: "Console App",
     startDate: "Feb 2025",
     endDate: "Apr 2025",
@@ -615,6 +621,11 @@ export const allProjects: Project[] = [  {
       Language: ["C++"],
       Concepts: ["DSA", "OOP"],
     },
+    screenshots: [
+      "https://res.cloudinary.com/dokut37k6/image/upload/v1798710472/d313b865-959b-48b9-bb7d-e0371c69e667.png",
+      "https://res.cloudinary.com/dokut37k6/image/upload/v1798710501/9b1be711-44ad-49cb-8359-177c63fe0c73.png",
+      "https://res.cloudinary.com/dokut37k6/image/upload/v1798710550/73061322-7b83-432d-a44c-31889a8dbf19.png",
+    ],
     projectType: "Console App",
     startDate: "Nov 2024",
     endDate: "Dec 2024",
@@ -636,6 +647,11 @@ export const allProjects: Project[] = [  {
       Language: ["C"],
       Concepts: ["File handling", "Pointer", "Basic Algorithm"],
     },
+    screenshots: [
+      "https://res.cloudinary.com/dokut37k6/image/upload/v1798710109/26a3625f-11b5-4d90-a9ab-ef10d8f7c520.png",
+      "https://res.cloudinary.com/dokut37k6/image/upload/v1798710142/6eea8856-6ef4-4a2a-b22b-5ca0de224f22.png",
+      "https://res.cloudinary.com/dokut37k6/image/upload/v1798710178/bf1bba65-dce9-4208-8c2c-18707981af94.png",
+    ],
     projectType: "Console App",
     startDate: "Jul 2024",
     endDate: "Aug 2024",
