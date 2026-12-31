@@ -82,6 +82,11 @@ export const featuredProjects: Project[] = [
     endDate: "Jul 2025",
     academicYear: "Year 2",
     demo: "https://youtu.be/ZU_P9FArZj4",
+    frontendUrl: "https://computer-shop-rho-wine.vercel.app/",
+    adminAccess: {
+      email: "admin@techgear.com",
+      password: "Admin@123",
+    },
     codeUrl: "https://github.com/CPF-CADT/computer-shop",
   },
   {

@@ -27,6 +27,7 @@ export interface Project {
   codeUrl?: string;
   frontendUrl?: string;
   backendUrl?: string;
+  adminAccess?: { email: string; password: string };
   inProgress?: boolean;
   gameFile?: string;
   youtubeVideoId?: string;

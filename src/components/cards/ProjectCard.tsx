@@ -739,6 +739,16 @@ const ProjectCard: React.FC<{ project: Project }> = ({ project }) => {
                                         </ul>
                                     </div>
 
+                                    {project.adminAccess && (
+                                        <div>
+                                            <h3 className="text-lg font-semibold text-gray-900 mb-2">Admin Access</h3>
+                                            <dl className="space-y-1 text-gray-600">
+                                                <div><dt className="inline font-medium">Email: </dt><dd className="inline">{project.adminAccess.email}</dd></div>
+                                                <div><dt className="inline font-medium">Password: </dt><dd className="inline">{project.adminAccess.password}</dd></div>
+                                            </dl>
+                                        </div>
+                                    )}
+
                                     {/* My Contribution */}
                                     <div>
                                         <h3 className="text-lg font-semibold text-gray-900 mb-2">My Contribution</h3>
